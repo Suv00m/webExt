@@ -1,0 +1,14 @@
+[project]
+name = "webext"
+version = "0.1.0"
+description = "RunPod serverless web crawling service using Crawl4AI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "crawl4ai>=0.4.0",
+    "loguru>=0.7.3",
+    "nest-asyncio>=1.6.0",
+    "pydantic>=2.12.5",
+    "runpod>=1.8.1",
+    "playwright>=1.48.0",
+]

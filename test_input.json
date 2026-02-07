@@ -1,0 +1,10 @@
+{
+    "input": {
+        "url": "https://docs.anthropic.com/en/docs/welcome",
+        "output_format": "markdown",
+        "include_links": true,
+        "include_images": false,
+        "only_main_content": true,
+        "timeout": 30
+    }
+}
